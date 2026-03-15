@@ -36,6 +36,11 @@ header {
     box-shadow: var(--neon-glow);
 }
 
+.logo-img{
+height:45px;
+object-fit:contain;
+}
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -173,7 +178,132 @@ nav {
     color: var(--bg-primary);
     box-shadow: var(--neon-glow);
 }
+/* ===== USUARIOS ===== */
 
+.usuarios-container{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+}
+
+.usuario-card{
+    background:#d9d9d9;
+    border-radius:15px;
+    padding:15px 20px;
+    text-decoration:none;
+    color:#000;
+    transition:0.3s;
+}
+
+.usuario-card h3{
+    margin:0;
+    font-size:20px;
+}
+
+.usuario-card p{
+    font-size:14px;
+    margin-top:4px;
+}
+
+.usuario-card:hover{
+    transform:scale(1.02);
+}
+
+/* ===== PEDIDOS ===== */
+
+.pedidos-container{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+}
+
+.pedido-card{
+    background:var(--card-bg);
+    border:1px solid var(--neon-green);
+    border-radius:var(--border-radius);
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+
+.pedido-card:hover{
+    box-shadow:var(--neon-glow);
+    transform:translateY(-2px);
+}
+
+.pedido-info h3{
+    color:var(--neon-green);
+    margin:0;
+}
+
+.pedido-info p{
+    color:var(--text-secondary);
+    font-size:14px;
+    margin-top:5px;
+}
+
+.pedido-acciones{
+    display:flex;
+    gap:10px;
+}
+
+/* boton detalle */
+
+.btn-detalle{
+    padding:8px 14px;
+    background:transparent;
+    border:2px solid var(--neon-green);
+    color:var(--neon-green);
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.btn-detalle:hover{
+    background:var(--neon-green);
+    color:#000;
+}
+
+/* boton check */
+
+.btn-entregado{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    border:none;
+    background:var(--neon-green);
+    color:#000;
+    font-size:18px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.input-select{
+
+    padding:0.8rem;
+    border-radius:var(--border-radius);
+    border:1px solid var(--text-secondary);
+    background-color:var(--bg-primary);
+    color:var(--text-primary);
+    font-size:1rem;
+
+}
+
+.input-select:focus{
+
+    outline:none;
+    border-color:var(--neon-green);
+    box-shadow:var(--neon-glow);
+
+}
 /* ===== FORMULARIOS (FLEXBOX) ===== */
 .form-container {
     max-width: 400px;

@@ -2,17 +2,68 @@
 
 <jsp:include page="../includes/header.jsp"/>
 
-<h2 style="text-align:center">
-Pedidos
-</h2>
 <link rel="stylesheet"
 href="${pageContext.request.contextPath}/css/estilos.css">
 
-<div class="form-container">
+<h2 style="text-align:center">
+Pedidos pendientes
+</h2>
 
-<p>Pedido #1001</p>
+<div class="pedidos-container">
 
-<button>Ver detalle</button>
+<!-- Pedido -->
+
+<div class="pedido-card">
+
+<div class="pedido-info">
+<h3>Pedido #32</h3>
+<p>Detalle del pedido</p>
+</div>
+
+<div class="pedido-acciones">
+
+<button class="btn-detalle">
+Ver detalle
+</button>
+
+<button class="btn-entregado">
+✔
+</button>
+
+</div>
+
+</div>
+
+
+<div class="pedido-card">
+
+<div class="pedido-info">
+<h3>Pedido #33</h3>
+<p>Detalle del pedido</p>
+</div>
+
+<div class="pedido-acciones">
+
+<button class="btn-detalle">
+Ver detalle
+</button>
+
+<button class="btn-entregado">
+✔
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div style="text-align:center; margin-top:30px">
+
+<a href="todosPedidos.jsp" class="btn-submit">
+Mostrar todos
+</a>
 
 </div>
 
